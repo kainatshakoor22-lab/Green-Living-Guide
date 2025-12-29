@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>All Plants - Green Living Guide</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="container">
+                <div class="logo">
+                    <h1>🌿 Green Living Guide</h1>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="plants.html" class="active">Plants</a></li>
+                    <li><a href="categories.html">Categories</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <h1>All Plants</h1>
+                <p>Discover our complete collection of plants with detailed information</p>
+            </div>
+        </section>
+
+        <section class="plants-section">
+            <div class="container">
+                <div class="filter-section">
+                    <select id="categoryFilter" class="filter-dropdown">
+                        <option value="all">All Categories</option>
+                        <option value="Indoor">Indoor</option>
+                        <option value="Outdoor">Outdoor</option>
+                        <option value="Herb">Herb</option>
+                        <option value="Medicinal">Medicinal</option>
+                        <option value="Succulent">Succulent</option>
+                    </select>
+                    <input type="text" id="searchInput" class="search-input" placeholder="Search plants...">
+                </div>
+                <div id="plants-grid" class="plants-grid">
+                    <!-- Plants will be loaded dynamically -->
+                </div>
+                <div id="loading" class="loading">Loading plants...</div>
+                <div id="no-results" class="no-results" style="display: none;">
+                    <p>No plants found matching your criteria.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Green Living Guide</h3>
+                    <p>Your trusted companion for plant care and green living.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="plants.html">Plants</a></li>
+                        <li><a href="categories.html">Categories</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p>Email: kainatshakoor363@gmail.com</p>
+                    <p>Phone: (+92) 123-4567</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Green Living Guide. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            loadAllPlants();
+            
+            // Add filter functionality
+            document.getElementById('categoryFilter').addEventListener('change', filterPlants);
+            document.getElementById('searchInput').addEventListener('input', filterPlants);
+        });
+    </script>
+</body>
+</html>
+

@@ -1,0 +1,43 @@
+QUICK SETUP GUIDE - Green Living Guide Website
+===============================================
+
+STEP 1: START XAMPP
+-------------------
+1. Open XAMPP Control Panel
+2. Click "Start" for Apache
+3. Click "Start" for MySQL
+
+STEP 2: CREATE DATABASE
+-----------------------
+Option A - Using phpMyAdmin Import:
+1. Open browser: http://localhost/phpmyadmin
+2. Click "Import" tab
+3. Click "Choose File" and select: database.sql
+4. Click "Go"
+
+Option B - Manual SQL:
+1. Open browser: http://localhost/phpmyadmin
+2. Click "New" to create database
+3. Name: plant_guide
+4. Select database, click "SQL" tab
+5. Copy/paste contents of database.sql
+6. Click "Go"
+
+STEP 3: VERIFY CONNECTION
+-------------------------
+1. Open browser: http://localhost/web1/test-connection.php
+2. You should see green checkmarks if everything works
+
+STEP 4: ACCESS WEBSITE
+----------------------
+Open browser: http://localhost/web1/
+
+That's it! Your website is ready to use.
+
+TROUBLESHOOTING:
+- If database connection fails: Check MySQL is running in XAMPP
+- If pages don't load: Verify all files are in C:\xampp\htdocs\web1\
+- If no plants show: Make sure database.sql was imported successfully
+
+For more details, see README.md
+

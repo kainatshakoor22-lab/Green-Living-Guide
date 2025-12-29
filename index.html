@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Green Living Guide - Plant Guidance Website</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="container">
+                <div class="logo">
+                    <h1>🌿 Green Living Guide</h1>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="plants.html">Plants</a></li>
+                    <li><a href="categories.html">Categories</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Welcome to Green Living Guide</h1>
+                <p>Discover the perfect plants for your home and lifestyle. Learn about benefits, care tips, and prices.</p>
+                <a href="plants.html" class="btn-primary">Explore Plants</a>
+            </div>
+        </section>
+
+        <section class="features">
+            <div class="container">
+                <h2>Why Choose Green Living?</h2>
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon">🌱</div>
+                        <h3>Air Purification</h3>
+                        <p>Plants naturally clean the air by removing toxins and producing oxygen.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">💚</div>
+                        <h3>Health Benefits</h3>
+                        <p>Improve your mental health, reduce stress, and boost productivity.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">💰</div>
+                        <h3>Affordable Prices</h3>
+                        <p>Find plants that fit your budget with transparent pricing information.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">📚</div>
+                        <h3>Expert Guidance</h3>
+                        <p>Learn everything about plant care, benefits, and growing tips.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="popular-plants">
+            <div class="container">
+                <h2>Popular Plants</h2>
+                <div id="popular-plants-grid" class="plants-grid">
+                    <!-- Plants will be loaded dynamically -->
+                </div>
+            </div>
+        </section>
+
+        <section class="cta-section">
+            <div class="container">
+                <h2>Ready to Start Your Green Journey?</h2>
+                <p>Browse our extensive collection of plants and find the perfect ones for your space.</p>
+                <a href="plants.html" class="btn-secondary">View All Plants</a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Green Living Guide</h3>
+                    <p>Your trusted companion for plant care and green living.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="plants.html">Plants</a></li>
+                        <li><a href="categories.html">Categories</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p>Email: kainatshakoor363@gmail.com</p>
+                    <p>Phone: (+92) 123-4567</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Green Living Guide. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        // Load popular plants on homepage
+        document.addEventListener('DOMContentLoaded', function() {
+            loadPopularPlants();
+        });
+    </script>
+</body>
+</html>
+
